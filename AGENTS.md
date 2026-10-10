@@ -1,7 +1,24 @@
-- working with content / page designer: when asked to manage content pages and components use the b2c-cli:b2c-content skill to learn how to do it
-- always use the b2c related skills to inform yourself on b2c cli syntax and conventions before attempting to run the b2c CLI. the skills include important idiomatic details about usage
-- do not assume values like library IDs or tenant IDs. These are almost always already configured in the default configuration for the sandbox/instance. Just lets the b2c cli load the defaults. Only if we explicitly need to provide a flag provide one.
-- when making metadata changes the user requests be sure to use the b2c job import (use the skill to learn) to reimport the changes if requested.
-- remember that b2c metadata outputs in a directory structure of largely XML files. observe the output paths of commands
+## Salesforce B2C Commerce
 
-- use the b2c-logs skill to retrieve logs for troubleshooting and debugging. This will help you understand what went wrong and how to fix it.
+Use available B2C Commerce skills and MCP tools for relevant tasks:
+
+- Development: platform documentation, storefront development, debugging,
+  logs, and deployment. i.e. `skills_read`, `docs_search`, `docs_read`, and related
+  MCP tools for skills and documentation
+- Administration and merchandising: job and checkout investigations,
+  products, promotions, site operations, and analytics are also available.
+
+Consult relevant skills and operational runbooks. When the B2C MCP is
+connected, discover its tools before using shell commands, direct HTTP
+requests, or browser automation. Prefer dedicated tools. For other supported
+API operations, use `scapi_search` to discover APIs and inspect schemas, then
+`scapi_execute` to call APIs, compose workflows, and filter results. If the
+MCP is unavailable or lacks a capability, follow available skills (`skills_read` and docs tools) and use
+the B2C CLI (`b2c`) where appropriate.
+
+Use existing project configuration. Ask if the target instance or site
+is unclear. The default configured instance is usually the preference when not otherwise specified
+
+prefer ecdn APIs in the scapi_search and execute code mode tools for ecdn analysis
+
+never read my dw.json yourself; always go through the tools

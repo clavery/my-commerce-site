@@ -32,6 +32,7 @@ server.get(
     cache.applyDefaultCache,
     function (req, res, next) {
         var customerProfile = req.currentCustomer && req.currentCustomer.profile;
+        
         var viewData = {
             title: 'Foo',
             message: 'Hello from test!',
@@ -58,6 +59,7 @@ server.get(
     cache.applyDefaultCache,
     function (req, res, next) {
         var customerProfile = req.currentCustomer && req.currentCustomer.profile;
+
         var viewData = {
             title: 'Foo',
             message: 'Hello from test!',
