@@ -1,7 +1,6 @@
 
 var LocalServiceRegistry = require('dw/svc/LocalServiceRegistry');
 
-
 var loyaltyService = LocalServiceRegistry.createService('loyalty.external.api', {
     createRequest: function (svc, customerNo) {
         svc.setRequestMethod('GET');
