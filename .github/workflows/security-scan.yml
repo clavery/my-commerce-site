@@ -1,0 +1,26 @@
+name: Security scan
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  security-events: write # for the SARIF upload
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: SalesforceCommerceCloud/b2c-developer-tooling/actions/setup@v2
+      # Readable findings in the job log; never fails.
+      - run: b2c security scan --fail-on none
+      # Fails the check on new high findings; findings in .b2c-security-baseline.json don't count.
+      - run: b2c security scan --fail-on high --format sarif --output security.sarif
+      - uses: github/codeql-action/upload-sarif@v4
+        if: always()
+        with:
+          sarif_file: security.sarif

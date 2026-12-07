@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "findings": [
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "cartridges/app_mysite/cartridge/controllers/Foo.js",
+      "fingerprint": "2ea052752b559123baa6eabd7f820a7d",
+      "message": "Route \"Foo-SubmitJSON\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "cartridges/app_mysite/cartridge/controllers/Foo.js",
+      "fingerprint": "527f61baf47f9b32c664acece858ab2a",
+      "message": "Route \"Foo-Submit\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/Account.js",
+      "fingerprint": "6d904b61a48bf6e2222bc692ee2192cc",
+      "message": "Route \"Account-PasswordResetDialogForm\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/Account.js",
+      "fingerprint": "77d38efc020f071f0a93ce3d4c398559",
+      "message": "Route \"Account-SaveNewPassword\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/Account.js",
+      "fingerprint": "bf58bffdc37a1a20ca5208dee5f7d9a6",
+      "message": "Route \"Account-DoSetNewPassword\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/Cart.js",
+      "fingerprint": "113601901255f463147fd58e173ad096",
+      "message": "Route \"Cart-SelectShippingMethod\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/Cart.js",
+      "fingerprint": "8cf71932c4cc37960e3edb9b1b300126",
+      "message": "Route \"Cart-EditProductLineItem\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/Cart.js",
+      "fingerprint": "e695ff1736bc475edc50fc882d179079",
+      "message": "Route \"Cart-AddBonusProducts\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/Cart.js",
+      "fingerprint": "f3bfee14e2ca9d4fdfa7748109647cda",
+      "message": "Route \"Cart-AddProduct\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/CheckoutAddressServices.js",
+      "fingerprint": "1ccd8d544ba511c0bece878ee321fc32",
+      "message": "Route \"CheckoutAddressServices-CreateNewAddress\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/CheckoutServices.js",
+      "fingerprint": "a2e159f4bb13abc748738d12556c5236",
+      "message": "Route \"CheckoutServices-PlaceOrder\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/CheckoutShippingServices.js",
+      "fingerprint": "0c2c0a558ca03cbe2a75de98cded6967",
+      "message": "Route \"CheckoutShippingServices-ToggleMultiShip\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/CheckoutShippingServices.js",
+      "fingerprint": "1102c7f72a3e39175b16865b581cec99",
+      "message": "Route \"CheckoutShippingServices-UpdateShippingMethodsList\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/CheckoutShippingServices.js",
+      "fingerprint": "5e217b610a75feba32da4912ca10e160",
+      "message": "Route \"CheckoutShippingServices-SelectShippingMethod\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/ContactUs.js",
+      "fingerprint": "da0ccbbd515a2ddd74f1808949f7e682",
+      "message": "Route \"ContactUs-Subscribe\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/CSRF.js",
+      "fingerprint": "1f2933688653cd1c3057f1aa782ea994",
+      "message": "Route \"CSRF-Generate\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/EmailSubscribe.js",
+      "fingerprint": "0aa06309864ced6231de3a13b1cc80f2",
+      "message": "Route \"EmailSubscribe-Subscribe\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "sfra-post-without-csrf",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/Order.js",
+      "fingerprint": "2c0c7cecbce01e345505b0113065f47e",
+      "message": "Route \"Order-Confirm\" accepts POST without a CSRF token check."
+    },
+    {
+      "ruleId": "open-redirect",
+      "file": "dependencies/app_storefront_base/cartridge/controllers/RedirectURL.js",
+      "fingerprint": "373ffe177e987e0bf81091fc56123bec",
+      "message": "Redirect destination can be chosen through the request; this allows redirects to other sites."
+    }
+  ]
+}
